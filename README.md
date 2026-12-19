@@ -1,8 +1,10 @@
 # AMIDONE V2
 
+![AMIDONE V2 interface on the Code Engine background](docs/preview.png)
+
 Marbled panels surround three tabs with independent settings and a draggable preview editor.
 
-This is a local Dear ImGui demonstration for Windows. Game-related controls only change the interface or its sample data.
+Built with Dear ImGui and C++ for Windows. All controls operate locally on the interface and its sample data.
 
 ## Try it
 
